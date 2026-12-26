@@ -5,7 +5,7 @@ Computer Science and Business Systems student (2027) building secure backends an
 <p>
   <a href="https://affan-imthiyaz.netlify.app/#contact" title="Contact me"><img src="https://skillicons.dev/icons?i=gmail" alt="Contact me" width="40" height="40"></a>
   <a href="https://www.linkedin.com/in/affan-ahmed1" title="LinkedIn"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="40" height="40"></a>
-  <a href="https://affan-imthiyaz.netlify.app/" title="Portfolio"><img src="assets/portfolio.svg" alt="Portfolio" width="40" height="40"></a>
+  <a href="https://affan-imthiyaz.netlify.app/" title="Portfolio"><img src="assets/portfolio.png" alt="Portfolio" width="40" height="40"></a>
   <a href="https://affan-imthiyaz.netlify.app/resume.pdf" title="Résumé"><img src="assets/resume.svg" alt="Résumé" width="40" height="40"></a>
 </p>
 
