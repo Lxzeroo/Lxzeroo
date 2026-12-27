@@ -1,14 +1,10 @@
-![An illustrated circuit connecting a terminal, a server, and a web app](assets/profile-banner.png)
-
 # Affan Imthiyaz Ahmed
 
-**I build secure backends and turn them into products people can use.**
+**I build secure backends and ship web products.**
 
-I’m a Computer Science and Business Systems student graduating in 2027. My projects span access control, cloud infrastructure, and web apps you can try in your browser.
+**[Portfolio](https://affan-imthiyaz.netlify.app/)** · **[Résumé](https://affan-imthiyaz.netlify.app/resume.pdf)** · [LinkedIn](https://www.linkedin.com/in/affan-ahmed1) · [Contact](https://affan-imthiyaz.netlify.app/#contact)
 
-**Open to 2027 graduate roles** in cybersecurity, cloud engineering, and software development.
-
-[Portfolio](https://affan-imthiyaz.netlify.app/) · [Résumé](https://affan-imthiyaz.netlify.app/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/affan-ahmed1) · [Contact](https://affan-imthiyaz.netlify.app/#contact)
+I’m a Computer Science and Business Systems student graduating in 2027. I’m open to graduate roles in **cybersecurity, cloud engineering, and software development**.
 
 ## Selected work
 
