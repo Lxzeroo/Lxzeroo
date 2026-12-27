@@ -1,12 +1,12 @@
-# Affan Imthiyaz Ahmed
+<h1><img src="assets/profile-nameplate.png" alt="Affan Imthiyaz Ahmed" width="760"></h1>
 
-**I build secure backends and ship web products.**
+**I build software, make ads, and take photographs.**
 
 **[Portfolio](https://affan-imthiyaz.netlify.app/)** · **[Résumé](https://affan-imthiyaz.netlify.app/resume.pdf)** · [LinkedIn](https://www.linkedin.com/in/affan-ahmed1) · [Contact](https://affan-imthiyaz.netlify.app/#contact)
 
-I’m a Computer Science and Business Systems student graduating in 2027. I’m open to graduate roles in **cybersecurity, cloud engineering, and software development**.
+I’m a Computer Science and Business Systems student graduating in 2027. I’m open to graduate roles in cybersecurity, cloud engineering, and software development, as well as creative collaborations.
 
-## Selected work
+## Selected software projects
 
 | Project | What I built |
 | :--- | :--- |
@@ -16,7 +16,7 @@ I’m a Computer Science and Business Systems student graduating in 2027. I’m 
 | [**Phishing URL Detector**](https://github.com/Lxzeroo/phishing-url-detector) | A local tool for triaging suspicious URLs, evaluated on domains held out of training. |
 | [**Grillion**](https://grillion.pages.dev/) | A daily geography and trivia game where points send your drill deeper. The portrait layout keeps the controls in reach on phones. |
 
-## Tools I build with
+## Engineering toolkit
 
 - **Backend** · Python, FastAPI, Java, Spring Boot
 - **Frontend** · TypeScript, React, Next.js, Tailwind CSS
